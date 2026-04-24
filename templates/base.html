@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>{% block title %}
+           {% endblock title %}
+    </title>
+    <link rel="stylesheet" href={% static "css/style.css" %} >
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    {% comment %} {% include 'inc/navbar.html'%} {% endcomment %}
+    <nav>
+        <div class="container">
+            <div class="navbar-logo"><h1>CSC</h1></div>
+            <div class="navbar">
+                <ul>
+                    <li><a href="#">Student Registration</a></li>
+                    <li><a href="#">Student List</a></li>
+                    <li><a href="#">Fee Management</a></li>
+                    <li><a href="#">Search &amp Filter</a></li>
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    {% block content %}
+
+    {% endblock content %}
+
+    {% block scripts %}
+    {% endblock scripts %}
+
+
+    <script src="index.js"></script>
+</body>
+</html>
